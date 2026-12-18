@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEWSラジオ IT</title>
+    <link>https://shichimionline.github.io/radio-x7k2/it/</link>
+    <description>毎朝のIT・テクノロジーニュースをVOICEVOXが読み上げる私用ポッドキャスト。ITmedia NEWS、PC Watch、INTERNET Watch、ケータイ Watch、GIGAZINEから厳選。</description>
+    <language>ja</language>
+    <itunes:author>Mai</itunes:author>
+    <itunes:summary>毎朝のIT・テクノロジーニュースをVOICEVOXが読み上げる私用ポッドキャスト。ITmedia NEWS、PC Watch、INTERNET Watch、ケータイ Watch、GIGAZINEから厳選。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://shichimionline.github.io/radio-x7k2/it/artwork.png"/>
+    <itunes:category text="Technology"/>
+    <image>
+      <url>https://shichimionline.github.io/radio-x7k2/it/artwork.png</url>
+      <title>NEWSラジオ IT</title>
+      <link>https://shichimionline.github.io/radio-x7k2/it/</link>
+    </image>
+    <atom:link href="https://shichimionline.github.io/radio-x7k2/it/podcast.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEWSラジオ IT 2026-12-19（土曜・小夜）</title>
+      <description>12月19日（土曜）のIT・テクノロジー。全11件：レトロゲーム機を彷彿とさせるAYANEOのAndro／明日から雪降る寒さ(&gt;_／ノートPCの電池劣化を抑える100W充電器、Anke ほか。</description>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/it/episodes/2026-12-19.mp3" length="3618602" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-19</guid>
+      <itunes:duration>5:01</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-18（金曜・東北きりたん）</title>
+      <description>12月18日（金曜）のIT・テクノロジー。全13件：Adobe、PhotoshopとLightroomに／キヤノン、「プリンターEDR」に脅威情報をMicro／【福田昭のセミコン業界最前線】投稿931件で過去最多 ほか。</description>
+      <pubDate>Thu, 17 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/it/episodes/2026-12-18.mp3" length="3228378" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-18</guid>
+      <itunes:duration>4:29</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-17（木曜・琴詠ニア）</title>
+      <description>12月17日（木曜）のIT・テクノロジー。全13件：ノートPCとモバイルモニターを上下2画面できるスタン／フルノシステムズ、「UNIFASクラウド」に統合管理／アイオーデータ、セキュリティストレージを一元管理でき ほか。</description>
+      <pubDate>Wed, 16 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/it/episodes/2026-12-17.mp3" length="3405490" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-17</guid>
+      <itunes:duration>4:44</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-16（水曜・雨晴はう）</title>
+      <description>12月16日（水曜）のIT・テクノロジー。全13件：ヨドバシカメラ、顧客のメールアドレス約1043万件が／Google、音楽生成AI「Lyria 4」発表 鼻／横浜で2027年4月開催の都市型音楽フェス「CENT ほか。</description>
+      <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/it/episodes/2026-12-16.mp3" length="3414706" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-16</guid>
+      <itunes:duration>4:44</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-15（火曜・春日部つむぎ）</title>
+      <description>12月15日（火）のIT・テクノロジー。全12件：リモート会議をボット不要で録音しローカルだけで文字起／動物医療を投資会社が悪化させていると獣医や飼い主が訴／無料公開されているAIモデルが消えないようにBitT ほか。</description>
+      <pubDate>Mon, 14 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/it/episodes/2026-12-15.mp3" length="3082074" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-15</guid>
+      <itunes:duration>4:17</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>番組紹介（IT・テクノロジー版）</title>
+      <description>NEWSラジオ IT・テクノロジー版の番組紹介。毎朝、主要ITメディアから厳選したニュースを約5分でお届けします。</description>
+      <pubDate>Sun, 13 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/it/episodes/2026-12-14.mp3" length="289304" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-14</guid>
+      <itunes:duration>0:24</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

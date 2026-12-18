@@ -1,0 +1,195 @@
+{
+ "episodes": [
+  {
+   "date": "2026-12-14",
+   "description": "12月14日（月）の朝刊。全11件：トップはVRAM 32GBのArc Pro B70（PC Watch）、ゲーム枠は原神初の常設カフェ「原神CAFE」有楽町マルイにオープンへ、ほか9件のまとめ。天気は中央区・曇り、最高8.7度、降水確率100%。",
+   "duration_sec": 353,
+   "file": "news_radio_2026-12-14.mp3",
+   "genre": "general",
+   "narrator": "ずんだもん",
+   "title": "NEWSラジオ 2026-12-14（月曜・ずんだもん）"
+  },
+  {
+   "date": "2026-12-14",
+   "description": "NEWSラジオ IT・テクノロジー版の番組紹介。毎朝、主要ITメディアから厳選したニュースを約5分でお届けします。",
+   "duration_sec": 24,
+   "file": "2026-12-14.mp3",
+   "genre": "it",
+   "narrator": "四国めたん",
+   "title": "番組紹介（IT・テクノロジー版）"
+  },
+  {
+   "date": "2026-12-14",
+   "description": "NEWSラジオ ゲーム版の番組紹介。毎朝、主要ゲームメディアから厳選したニュースを約5分でお届けします。",
+   "duration_sec": 20,
+   "file": "2026-12-14.mp3",
+   "genre": "game",
+   "narrator": "春日部つむぎ",
+   "title": "番組紹介（ゲーム版）"
+  },
+  {
+   "genre": "general",
+   "date": "2026-12-15",
+   "file": "news_radio_2026-12-15.mp3",
+   "title": "NEWSラジオ 2026-12-15（火曜・四国めたん）",
+   "narrator": "四国めたん",
+   "duration_sec": 224,
+   "description": "12月15日（火）の総合ニュース。全16件：第一報は「格闘技イベントへの参加」 ３等陸尉死亡で小／食料品の消費税減税関連法 異例の逆転可決で成立 8％／日産 開発期間を半分以下に短縮する自動車の新モデル公 ほか。"
+  },
+  {
+   "genre": "it",
+   "date": "2026-12-15",
+   "file": "2026-12-15.mp3",
+   "title": "NEWSラジオ IT 2026-12-15（火曜・春日部つむぎ）",
+   "narrator": "春日部つむぎ",
+   "duration_sec": 257,
+   "description": "12月15日（火）のIT・テクノロジー。全12件：リモート会議をボット不要で録音しローカルだけで文字起／動物医療を投資会社が悪化させていると獣医や飼い主が訴／無料公開されているAIモデルが消えないようにBitT ほか。"
+  },
+  {
+   "genre": "game",
+   "date": "2026-12-15",
+   "file": "2026-12-15.mp3",
+   "title": "NEWSラジオ ゲーム 2026-12-15（火曜・雨晴はう）",
+   "narrator": "雨晴はう",
+   "duration_sec": 288,
+   "description": "12月15日（火）のゲームニュース。全15件：レンタルサーバー大手「エックスサーバー」、申し込み殺／【追悼】麻枝准氏が残したもの：泣きゲーが『Fate』／成歩堂龍一が帰ってきた！『逆転裁判』完全新作や『テイ ほか。"
+  },
+  {
+   "genre": "general",
+   "date": "2026-12-16",
+   "file": "news_radio_2026-12-16.mp3",
+   "title": "NEWSラジオ 2026-12-16（水曜・春日部つむぎ）",
+   "narrator": "春日部つむぎ",
+   "duration_sec": 227,
+   "description": "12月16日（水曜）の総合ニュース。全16件：【動画】Pickup NEWS（12月16日）／陸自隊員死亡事件 陸自トップ “報道まで大臣に直接報／【ライブ配信】高市首相 記者会見 ほか。"
+  },
+  {
+   "genre": "it",
+   "date": "2026-12-16",
+   "file": "2026-12-16.mp3",
+   "title": "NEWSラジオ IT 2026-12-16（水曜・雨晴はう）",
+   "narrator": "雨晴はう",
+   "duration_sec": 284,
+   "description": "12月16日（水曜）のIT・テクノロジー。全13件：ヨドバシカメラ、顧客のメールアドレス約1043万件が／Google、音楽生成AI「Lyria 4」発表 鼻／横浜で2027年4月開催の都市型音楽フェス「CENT ほか。"
+  },
+  {
+   "genre": "game",
+   "date": "2026-12-16",
+   "file": "2026-12-16.mp3",
+   "title": "NEWSラジオ ゲーム 2026-12-16（水曜・琴詠ニア）",
+   "narrator": "琴詠ニア",
+   "duration_sec": 284,
+   "description": "12月16日（水曜）のゲームニュース。全14件：2026年GOTY サウンドデザイン賞／ゲームに映画スターや芸能人って必要？：#513 しゃ／「パルワールド」v1.1アップデート「Side by ほか。"
+  },
+  {
+   "genre": "general",
+   "date": "2026-12-17",
+   "file": "news_radio_2026-12-17.mp3",
+   "title": "NEWSラジオ 2026-12-17（木曜・雨晴はう）",
+   "narrator": "雨晴はう",
+   "duration_sec": 202,
+   "description": "12月17日（木曜）の総合ニュース。全16件：私的「訓練」に参加の陸自隊員ら5人を逮捕 傷害容疑 ／米国株、ダウ反発し202ドル高 米中が半導体で協力と／超薄型スマホは一過性のブームか、iPhone Air ほか。"
+  },
+  {
+   "genre": "it",
+   "date": "2026-12-17",
+   "file": "2026-12-17.mp3",
+   "title": "NEWSラジオ IT 2026-12-17（木曜・琴詠ニア）",
+   "narrator": "琴詠ニア",
+   "duration_sec": 284,
+   "description": "12月17日（木曜）のIT・テクノロジー。全13件：ノートPCとモバイルモニターを上下2画面できるスタン／フルノシステムズ、「UNIFASクラウド」に統合管理／アイオーデータ、セキュリティストレージを一元管理でき ほか。"
+  },
+  {
+   "genre": "game",
+   "date": "2026-12-17",
+   "file": "2026-12-17.mp3",
+   "title": "NEWSラジオ ゲーム 2026-12-17（木曜・東北きりたん）",
+   "narrator": "東北きりたん",
+   "duration_sec": 252,
+   "description": "12月17日（木曜）のゲームニュース。全15件：「チョコボール×サンリオキャラクターズ」コラボグッズ／『白銀の城』、全部入りすぎて圧倒される：今週遊んだゲ／【トウフェル攻略】リセマラおすすめ最強SSRキャラは ほか。"
+  },
+  {
+   "genre": "general",
+   "date": "2026-12-18",
+   "file": "news_radio_2026-12-18.mp3",
+   "title": "NEWSラジオ 2026-12-18（金曜・琴詠ニア）",
+   "narrator": "琴詠ニア",
+   "duration_sec": 187,
+   "description": "12月18日（金曜）の総合ニュース。全16件：薬価改定 革新的新薬を高く設定できるよう見直しへ詰め／政府 安全保障関連3文書 きょう閣議決定へ／東京と地方の税収格差是正へ きょう税制改正大綱決定 ほか。"
+  },
+  {
+   "genre": "it",
+   "date": "2026-12-18",
+   "file": "2026-12-18.mp3",
+   "title": "NEWSラジオ IT 2026-12-18（金曜・東北きりたん）",
+   "narrator": "東北きりたん",
+   "duration_sec": 269,
+   "description": "12月18日（金曜）のIT・テクノロジー。全13件：Adobe、PhotoshopとLightroomに／キヤノン、「プリンターEDR」に脅威情報をMicro／【福田昭のセミコン業界最前線】投稿931件で過去最多 ほか。"
+  },
+  {
+   "genre": "game",
+   "date": "2026-12-18",
+   "file": "2026-12-18.mp3",
+   "title": "NEWSラジオ ゲーム 2026-12-18（金曜・小夜）",
+   "narrator": "小夜",
+   "duration_sec": 308,
+   "description": "12月18日（金曜）のゲームニュース。全13件：『英雄伝説 界の軌跡Ⅱ -Welcome to NO／ミミックに挟まれるフリーレン！アベイルで「葬送のフリ／「Steamウィンターセール 2026」開幕、厳選お ほか。"
+  },
+  {
+   "genre": "general",
+   "date": "2026-12-19",
+   "file": "news_radio_2026-12-19.mp3",
+   "title": "NEWSラジオ 2026-12-19（土曜・東北きりたん）",
+   "narrator": "東北きりたん",
+   "duration_sec": 165,
+   "description": "12月19日（土曜）の総合ニュース。全16件：陸自隊員死亡事件 逮捕された元隊員の動画には…／規制改革で意見書まとめ“AI活用と弁理士業務線引き検／高市首相 安保3文書の決定受け“強い覚悟と責任を持っ ほか。"
+  },
+  {
+   "genre": "it",
+   "date": "2026-12-19",
+   "file": "2026-12-19.mp3",
+   "title": "NEWSラジオ IT 2026-12-19（土曜・小夜）",
+   "narrator": "小夜",
+   "duration_sec": 301,
+   "description": "12月19日（土曜）のIT・テクノロジー。全11件：レトロゲーム機を彷彿とさせるAYANEOのAndro／明日から雪降る寒さ(>_／ノートPCの電池劣化を抑える100W充電器、Anke ほか。"
+  },
+  {
+   "genre": "game",
+   "date": "2026-12-19",
+   "file": "2026-12-19.mp3",
+   "title": "NEWSラジオ ゲーム 2026-12-19（土曜・ずんだもん）",
+   "narrator": "ずんだもん",
+   "duration_sec": 304,
+   "description": "12月19日（土曜）のゲームニュース。全13件：公式番組「映画『ゼルダの伝説』Direct 2026／DCヒーローとヴィランが集結する対戦格闘ゲーム「イン／モンチッチ×サンリオの「なりきりデザイン」が可愛い！ ほか。"
+  }
+ ],
+ "shows": [
+  {
+   "category": "News",
+   "description": "毎朝のニュースをVOICEVOXが読み上げる私用ポッドキャスト。見出しと要約から自動生成。",
+   "genre": "general",
+   "label": "総合",
+   "path": "",
+   "subcategory": "Daily News",
+   "title": "NEWSラジオ"
+  },
+  {
+   "category": "Technology",
+   "description": "毎朝のIT・テクノロジーニュースをVOICEVOXが読み上げる私用ポッドキャスト。ITmedia NEWS、PC Watch、INTERNET Watch、ケータイ Watch、GIGAZINEから厳選。",
+   "genre": "it",
+   "label": "IT・テクノロジー",
+   "path": "it",
+   "subcategory": null,
+   "title": "NEWSラジオ IT"
+  },
+  {
+   "category": "Leisure",
+   "description": "毎朝のゲームニュースをVOICEVOXが読み上げる私用ポッドキャスト。GAME Watch、AUTOMATON、IGN Japan、INSIDEから厳選。",
+   "genre": "game",
+   "label": "ゲーム",
+   "path": "game",
+   "subcategory": "Video Games",
+   "title": "NEWSラジオ ゲーム"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEWSラジオ ゲーム</title>
+    <link>https://shichimionline.github.io/radio-x7k2/game/</link>
+    <description>毎朝のゲームニュースをVOICEVOXが読み上げる私用ポッドキャスト。GAME Watch、AUTOMATON、IGN Japan、INSIDEから厳選。</description>
+    <language>ja</language>
+    <itunes:author>Mai</itunes:author>
+    <itunes:summary>毎朝のゲームニュースをVOICEVOXが読み上げる私用ポッドキャスト。GAME Watch、AUTOMATON、IGN Japan、INSIDEから厳選。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://shichimionline.github.io/radio-x7k2/game/artwork.png"/>
+    <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+    <image>
+      <url>https://shichimionline.github.io/radio-x7k2/game/artwork.png</url>
+      <title>NEWSラジオ ゲーム</title>
+      <link>https://shichimionline.github.io/radio-x7k2/game/</link>
+    </image>
+    <atom:link href="https://shichimionline.github.io/radio-x7k2/game/podcast.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-19（土曜・ずんだもん）</title>
+      <description>12月19日（土曜）のゲームニュース。全13件：公式番組「映画『ゼルダの伝説』Direct 2026／DCヒーローとヴィランが集結する対戦格闘ゲーム「イン／モンチッチ×サンリオの「なりきりデザイン」が可愛い！ ほか。</description>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/game/episodes/2026-12-19.mp3" length="3653754" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-19</guid>
+      <itunes:duration>5:04</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-18（金曜・小夜）</title>
+      <description>12月18日（金曜）のゲームニュース。全13件：『英雄伝説 界の軌跡Ⅱ -Welcome to NO／ミミックに挟まれるフリーレン！アベイルで「葬送のフリ／「Steamウィンターセール 2026」開幕、厳選お ほか。</description>
+      <pubDate>Thu, 17 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/game/episodes/2026-12-18.mp3" length="3699246" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-18</guid>
+      <itunes:duration>5:08</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-17（木曜・東北きりたん）</title>
+      <description>12月17日（木曜）のゲームニュース。全15件：「チョコボール×サンリオキャラクターズ」コラボグッズ／『白銀の城』、全部入りすぎて圧倒される：今週遊んだゲ／【トウフェル攻略】リセマラおすすめ最強SSRキャラは ほか。</description>
+      <pubDate>Wed, 16 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/game/episodes/2026-12-17.mp3" length="3022174" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-17</guid>
+      <itunes:duration>4:12</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-16（水曜・琴詠ニア）</title>
+      <description>12月16日（水曜）のゲームニュース。全14件：2026年GOTY サウンドデザイン賞／ゲームに映画スターや芸能人って必要？：#513 しゃ／「パルワールド」v1.1アップデート「Side by ほか。</description>
+      <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/game/episodes/2026-12-16.mp3" length="3405206" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-16</guid>
+      <itunes:duration>4:44</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-15（火曜・雨晴はう）</title>
+      <description>12月15日（火）のゲームニュース。全15件：レンタルサーバー大手「エックスサーバー」、申し込み殺／【追悼】麻枝准氏が残したもの：泣きゲーが『Fate』／成歩堂龍一が帰ってきた！『逆転裁判』完全新作や『テイ ほか。</description>
+      <pubDate>Mon, 14 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/game/episodes/2026-12-15.mp3" length="3451574" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-15</guid>
+      <itunes:duration>4:48</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>番組紹介（ゲーム版）</title>
+      <description>NEWSラジオ ゲーム版の番組紹介。毎朝、主要ゲームメディアから厳選したニュースを約5分でお届けします。</description>
+      <pubDate>Sun, 13 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/game/episodes/2026-12-14.mp3" length="235440" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-14</guid>
+      <itunes:duration>0:20</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
