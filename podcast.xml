@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEWSラジオ</title>
+    <link>https://shichimionline.github.io/radio-x7k2/</link>
+    <description>毎朝のニュースをVOICEVOXが読み上げる私用ポッドキャスト。見出しと要約から自動生成。</description>
+    <language>ja</language>
+    <itunes:author>Mai</itunes:author>
+    <itunes:summary>毎朝のニュースをVOICEVOXが読み上げる私用ポッドキャスト。見出しと要約から自動生成。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://shichimionline.github.io/radio-x7k2/artwork.png"/>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <image>
+      <url>https://shichimionline.github.io/radio-x7k2/artwork.png</url>
+      <title>NEWSラジオ</title>
+      <link>https://shichimionline.github.io/radio-x7k2/</link>
+    </image>
+    <atom:link href="https://shichimionline.github.io/radio-x7k2/podcast.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEWSラジオ 2026-12-26（土曜・東北きりたん）</title>
+      <description>12月26日（土曜）の総合ニュース。全16件：防衛省 陸自事件受け 可能なものから再発防止対策を講／小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳／来年度予算案 与党“年度内成立目指す”野党“内容精査 ほか。</description>
+      <pubDate>Fri, 25 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-26.mp3" length="2483022" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-26</guid>
+      <itunes:duration>3:27</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-25（金曜・琴詠ニア）</title>
+      <description>12月25日（金曜）の総合ニュース。全16件：京成電鉄 押上線の脱線事故 “25日か26日中の運転／陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概／腕時計業者強盗事件 車内に警棒 現金は見つからず 名 ほか。</description>
+      <pubDate>Thu, 24 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-25.mp3" length="3173062" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-25</guid>
+      <itunes:duration>4:24</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-24（木曜・雨晴はう）</title>
+      <description>12月24日（木曜）の総合ニュース。全16件：【市場反応】米・11月コアPCE価格指数は予想外に加／臨時国会 政府提出法案が全て成立 - Yahoo!ニ／フィギュア・ザギトワが競技引退 - Yahoo!ニュ ほか。</description>
+      <pubDate>Wed, 23 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-24.mp3" length="1971238" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-24</guid>
+      <itunes:duration>2:44</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-23（水曜・春日部つむぎ）</title>
+      <description>12月23日（水曜）の総合ニュース。全16件：ウクライナが自国開発した弾道ミサイル、ロシア軍の施設／バスケ強豪高の指導者が暴力 資格停止2年、暴言も（共／福岡県議会資料紛失は提出漏れか ほか。</description>
+      <pubDate>Tue, 22 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-23.mp3" length="1558830" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-23</guid>
+      <itunes:duration>2:10</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-22（火曜・四国めたん）</title>
+      <description>12月22日（火曜）の総合ニュース。全16件：防衛省 宇宙空間の能力向上図り来年2月に衛星打ち上げ／国会あす会期末 定数削減法案などで最終盤の論戦へ／陸自事件で小泉防衛相対応に疑問の声 きょう国会で質疑 ほか。</description>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-22.mp3" length="2665034" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-22</guid>
+      <itunes:duration>3:42</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-21（月曜・ずんだもん）</title>
+      <description>12月21日（月曜）の総合ニュース。全16件：福岡県議会 百条委員会 きょう藏内前議長の証人尋問／延長国会 あさって会期末 定数削減法案めぐり与野党調／陸自隊員死亡「私的な訓練」夜間含め断続的に暴行か 経 ほか。</description>
+      <pubDate>Sun, 20 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-21.mp3" length="3012074" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-21</guid>
+      <itunes:duration>4:11</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-20（日曜・小夜）</title>
+      <description>12月20日（日曜）の総合ニュース。全16件：陸自隊員死亡事件「主催者側は責任負わない」同意書出さ／大阪 岸和田 公園に車突っ込む 女性死亡 女児がマン／映画「SHIROBAKO」のメインキャストとして賀喜 ほか。</description>
+      <pubDate>Sat, 19 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-20.mp3" length="2973470" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-20</guid>
+      <itunes:duration>4:08</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-19（土曜・東北きりたん）</title>
+      <description>12月19日（土曜）の総合ニュース。全16件：陸自隊員死亡事件 逮捕された元隊員の動画には…／規制改革で意見書まとめ“AI活用と弁理士業務線引き検／高市首相 安保3文書の決定受け“強い覚悟と責任を持っ ほか。</description>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-19.mp3" length="1986510" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-19</guid>
+      <itunes:duration>2:45</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-18（金曜・琴詠ニア）</title>
+      <description>12月18日（金曜）の総合ニュース。全16件：薬価改定 革新的新薬を高く設定できるよう見直しへ詰め／政府 安全保障関連3文書 きょう閣議決定へ／東京と地方の税収格差是正へ きょう税制改正大綱決定 ほか。</description>
+      <pubDate>Thu, 17 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-18.mp3" length="2244838" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-18</guid>
+      <itunes:duration>3:07</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-17（木曜・雨晴はう）</title>
+      <description>12月17日（木曜）の総合ニュース。全16件：私的「訓練」に参加の陸自隊員ら5人を逮捕 傷害容疑 ／米国株、ダウ反発し202ドル高 米中が半導体で協力と／超薄型スマホは一過性のブームか、iPhone Air ほか。</description>
+      <pubDate>Wed, 16 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-17.mp3" length="2430598" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-17</guid>
+      <itunes:duration>3:22</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-16（水曜・春日部つむぎ）</title>
+      <description>12月16日（水曜）の総合ニュース。全16件：【動画】Pickup NEWS（12月16日）／陸自隊員死亡事件 陸自トップ “報道まで大臣に直接報／【ライブ配信】高市首相 記者会見 ほか。</description>
+      <pubDate>Tue, 15 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-16.mp3" length="2726094" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-16</guid>
+      <itunes:duration>3:47</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-15（火曜・四国めたん）</title>
+      <description>12月15日（火）の総合ニュース。全16件：第一報は「格闘技イベントへの参加」 ３等陸尉死亡で小／食料品の消費税減税関連法 異例の逆転可決で成立 8％／日産 開発期間を半分以下に短縮する自動車の新モデル公 ほか。</description>
+      <pubDate>Mon, 14 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-15.mp3" length="2690666" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-15</guid>
+      <itunes:duration>3:44</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ 2026-12-14（月曜・ずんだもん）</title>
+      <description>12月14日（月）の朝刊。全11件：トップはVRAM 32GBのArc Pro B70（PC Watch）、ゲーム枠は原神初の常設カフェ「原神CAFE」有楽町マルイにオープンへ、ほか9件のまとめ。天気は中央区・曇り、最高8.7度、降水確率100%。</description>
+      <pubDate>Sun, 13 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://shichimionline.github.io/radio-x7k2/episodes/news_radio_2026-12-14.mp3" length="4239903" type="audio/mpeg"/>
+      <guid isPermaLink="false">news-radio-2026-12-14</guid>
+      <itunes:duration>5:53</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
