@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEWSラジオ ゲーム</title>
+    <link>https://ShichimiOnline.github.io/radio-x7k2/game/</link>
+    <description>毎朝のゲームニュースをVOICEVOXが読み上げる私用ポッドキャスト。GAME Watch、AUTOMATON、IGN Japan、INSIDEから厳選。</description>
+    <language>ja</language>
+    <itunes:author>Mai</itunes:author>
+    <itunes:summary>毎朝のゲームニュースをVOICEVOXが読み上げる私用ポッドキャスト。GAME Watch、AUTOMATON、IGN Japan、INSIDEから厳選。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://ShichimiOnline.github.io/radio-x7k2/game/artwork.png"/>
+    <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+    <image>
+      <url>https://ShichimiOnline.github.io/radio-x7k2/game/artwork.png</url>
+      <title>NEWSラジオ ゲーム</title>
+      <link>https://ShichimiOnline.github.io/radio-x7k2/game/</link>
+    </image>
+    <atom:link href="https://ShichimiOnline.github.io/radio-x7k2/game/podcast.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEWSラジオ ゲーム 2027-01-02（土曜・ずんだもん）</title>
+      <description>1月2日（土曜）のゲームニュース。全16件：2027年ゲームメーカー129社の年賀状を一挙公開！／パルコで「ジョジョ」タイアップの「グランバザール」開／ユニクロ「集英社100周年UT」の 「ダンダダン」T ほか。</description>
+      <pubDate>Fri, 01 Jan 2027 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2027-01-02.mp3" length="4038522" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2027-01-02</guid>
+      <itunes:duration>5:36</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2027-01-01（金曜・小夜）</title>
+      <description>1月1日（金曜）のゲームニュース。全13件：アベイルで「MARVEL」デザインのグッズが発売！映／ギラギラで気分が上がる「マツケン」グッズ！役立つ雑貨／「MELTY BLOOD: TWI-LUMINA」， ほか。</description>
+      <pubDate>Thu, 31 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2027-01-01.mp3" length="4075374" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2027-01-01</guid>
+      <itunes:duration>5:40</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-31（木曜・東北きりたん）</title>
+      <description>12月31日（木曜）のゲームニュース。全14件：『ローグオービット』HGガンダムヘリックスや『SEE／「コードギアス 反逆のルルーシュ」より「C.C.」「／しまむら2027年初売りに「ポケモン」福袋がやってく ほか。</description>
+      <pubDate>Wed, 30 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-31.mp3" length="3470590" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-31</guid>
+      <itunes:duration>4:49</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-30（水曜・琴詠ニア）</title>
+      <description>12月30日（水曜）のゲームニュース。全15件：『勝利の女神：NIKKE』ソーダが迫力満点の戦闘ポー／最大4人協力・サル使役サバイバルクラフト『The S／【特集】年末年始に遊び納め！ 2027年にサービス終 ほか。</description>
+      <pubDate>Tue, 29 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-30.mp3" length="3973142" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-30</guid>
+      <itunes:duration>5:31</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-29（火曜・雨晴はう）</title>
+      <description>12月29日（火曜）のゲームニュース。全15件：『勝利の女神：NIKKE』人気投票の結果発表《1位～／ボリュームが凄い…！『勝利の女神：NIKKE』より「／高知能エイリアンから逃げるホラー『エイリアン アイソ ほか。</description>
+      <pubDate>Mon, 28 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-29.mp3" length="3775574" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-29</guid>
+      <itunes:duration>5:15</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-28（月曜・春日部つむぎ）</title>
+      <description>12月28日（月曜）のゲームニュース。全15件：だまし絵パズル『モニュメントバレー3』24時間限定で／Switch2/Switchソフトの「ニンテンドーe／「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっ ほか。</description>
+      <pubDate>Sun, 27 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-28.mp3" length="3741022" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-28</guid>
+      <itunes:duration>5:12</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-27（日曜・四国めたん）</title>
+      <description>12月27日（日曜）のゲームニュース。全14件：なんというハイレグ！「楽園追放」アンジェラの1/6フ／スタイリッシュ荒ぶりリズムゲーム『UNBEATABL／【コスプレ】大人気『NIKKE』がコミケに勢揃い！異 ほか。</description>
+      <pubDate>Sat, 26 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-27.mp3" length="3452442" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-27</guid>
+      <itunes:duration>4:48</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-26（土曜・ずんだもん）</title>
+      <description>12月26日（土曜）のゲームニュース。全13件：『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い／本物すぎる「ティファ」に夏衣装の『ブルアカ』、艶やか／しまむらの「セ・リーグ2球団」グッズが受注締切間近！ ほか。</description>
+      <pubDate>Fri, 25 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-26.mp3" length="4113402" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-26</guid>
+      <itunes:duration>5:43</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-25（金曜・小夜）</title>
+      <description>12月25日（金曜）のゲームニュース。全13件：『白銀の城』新アプデで、「ロード演出」がキャラ画面か／「機動戦士ガンダムSEED」DESTINYとFREE／マイメロディやクロミたちが“ひつじ”のパジャマ姿でお ほか。</description>
+      <pubDate>Thu, 24 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-25.mp3" length="4208718" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-25</guid>
+      <itunes:duration>5:51</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-24（木曜・東北きりたん）</title>
+      <description>12月24日（木曜）のゲームニュース。全13件：『STRANGER THAN HEAVEN』のバトル／ハローキティやハンギョドンたちのもこもこフェイス！「／「ワンピース」“艶感”にこだわった「軍子宮」と、「ル ほか。</description>
+      <pubDate>Wed, 23 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-24.mp3" length="3535678" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-24</guid>
+      <itunes:duration>4:55</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-23（水曜・琴詠ニア）</title>
+      <description>12月23日（水曜）のゲームニュース。全14件：結局、GOTYは「GTA6」なのか? IGN JAP／「プロセカ」，「シャンティ」セカイver.のフルサイ／宝多六花、新条アカネたちの描き下ろし"ダイナーSty ほか。</description>
+      <pubDate>Tue, 22 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-23.mp3" length="3945494" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-23</guid>
+      <itunes:duration>5:29</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-22（火曜・雨晴はう）</title>
+      <description>12月22日（火曜）のゲームニュース。全15件：アニメ「薬屋のひとりごと」より「猫猫」プライズフィギ／ホロライブ・猫又おかゆが、”メン限衣装”でプライズフ／「グラブル」、橋本環奈さん主演のTVCMを12月22 ほか。</description>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-22.mp3" length="3511190" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-22</guid>
+      <itunes:duration>4:52</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-21（月曜・春日部つむぎ）</title>
+      <description>12月21日（月曜）のゲームニュース。全13件：「パンどろぼう」丸いコレクション缶「プチキャン」が発／「サンリオキャラクターズ」"誕生石"イメージの描き下／墓守生活ゲーム『Graveyard Keeper』2 ほか。</description>
+      <pubDate>Sun, 20 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-21.mp3" length="3673918" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-21</guid>
+      <itunes:duration>5:06</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-20（日曜・四国めたん）</title>
+      <description>12月20日（日曜）のゲームニュース。全15件：雪遊びする「プーさん」たち！陶器のようなツヤツヤ彩色／名探偵コナン「めじるしアクセサリー」第4弾！キック力／SF終末世界ADV『1000xRESIST』24時間 ほか。</description>
+      <pubDate>Sat, 19 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-20.mp3" length="3503418" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-20</guid>
+      <itunes:duration>4:52</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ ゲーム 2026-12-19（土曜・ずんだもん）</title>
+      <description>12月19日（土曜）のゲームニュース。全13件：公式番組「映画『ゼルダの伝説』Direct 2026／DCヒーローとヴィランが集結する対戦格闘ゲーム「イン／モンチッチ×サンリオの「なりきりデザイン」が可愛い！ ほか。</description>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/game/episodes/2026-12-19.mp3" length="3653754" type="audio/mpeg"/>
+      <guid isPermaLink="false">game-news-radio-2026-12-19</guid>
+      <itunes:duration>5:04</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

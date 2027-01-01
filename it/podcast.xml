@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEWSラジオ IT</title>
+    <link>https://ShichimiOnline.github.io/radio-x7k2/it/</link>
+    <description>毎朝のIT・テクノロジーニュースをVOICEVOXが読み上げる私用ポッドキャスト。ITmedia NEWS、PC Watch、INTERNET Watch、ケータイ Watch、GIGAZINEから厳選。</description>
+    <language>ja</language>
+    <itunes:author>Mai</itunes:author>
+    <itunes:summary>毎朝のIT・テクノロジーニュースをVOICEVOXが読み上げる私用ポッドキャスト。ITmedia NEWS、PC Watch、INTERNET Watch、ケータイ Watch、GIGAZINEから厳選。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="https://ShichimiOnline.github.io/radio-x7k2/it/artwork.png"/>
+    <itunes:category text="Technology"/>
+    <image>
+      <url>https://ShichimiOnline.github.io/radio-x7k2/it/artwork.png</url>
+      <title>NEWSラジオ IT</title>
+      <link>https://ShichimiOnline.github.io/radio-x7k2/it/</link>
+    </image>
+    <atom:link href="https://ShichimiOnline.github.io/radio-x7k2/it/podcast.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEWSラジオ IT 2027-01-02（土曜・小夜）</title>
+      <description>1月2日（土曜）のIT・テクノロジー。全15件：なんて優雅なの♡ 英国王室御用達ブランド「WEDGW／ドコモ、「第103回箱根駅伝」で通信対策強化 5G設／GODIVA（ゴディバ）の「ハッピーバッグ」がビッカ ほか。</description>
+      <pubDate>Fri, 01 Jan 2027 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2027-01-02.mp3" length="3876938" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2027-01-02</guid>
+      <itunes:duration>5:23</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2027-01-01（金曜・東北きりたん）</title>
+      <description>1月1日（金曜）のIT・テクノロジー。全14件：年頭所感2027：NTTドコモビジネス 小島社長／[格安スマホ＆SIMトレンドチェック！] 「mine／サンリオの福袋は今年も4990円！ 長年買い続けて感 ほか。</description>
+      <pubDate>Thu, 31 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2027-01-01.mp3" length="3321402" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2027-01-01</guid>
+      <itunes:duration>4:37</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-31（木曜・琴詠ニア）</title>
+      <description>12月31日（木曜）のIT・テクノロジー。全15件：【4コマ】魔王軍はホワイト企業 2219話目「年末の／スズキ「e SKY」を買ったMT派の筆者、初EVに約／【大河原克行の「パソコン業界、東奔西走」】顧客満足度 ほか。</description>
+      <pubDate>Wed, 30 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-31.mp3" length="3615442" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-31</guid>
+      <itunes:duration>5:01</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-30（水曜・雨晴はう）</title>
+      <description>12月30日（水曜）のIT・テクノロジー。全14件：2026年12月28日のヘッドラインニュース／【AIこんな感じで使ってます】「AI怖い(まんじゅう／【やじうまミニレビュー】E Inkなのにスクロールが ほか。</description>
+      <pubDate>Tue, 29 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-30.mp3" length="3652306" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-30</guid>
+      <itunes:duration>5:04</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-29（火曜・春日部つむぎ）</title>
+      <description>12月29日（火曜）のIT・テクノロジー。全13件：【西川和久の不定期コラム】コードも日常作業もAI任せ／故障したポータブル電源、どう手放す？Ankerの回収／【AIこんな感じで使ってます】スペック解説の下書きは ほか。</description>
+      <pubDate>Mon, 28 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-29.mp3" length="3313626" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-29</guid>
+      <itunes:duration>4:36</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-28（月曜・四国めたん）</title>
+      <description>12月28日（月曜）のIT・テクノロジー。全14件：【4コマ】魔王軍はホワイト企業 2216話目「年末の／AIに丸投げ……で失敗 漫画「1週間後に生成AIで恥／ATOKが間違えた文章も正しく変換。AI対応IMEが ほか。</description>
+      <pubDate>Sun, 27 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-28.mp3" length="3467702" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-28</guid>
+      <itunes:duration>4:49</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-27（日曜・ずんだもん）</title>
+      <description>12月27日（日曜）のIT・テクノロジー。全15件：【4コマ】サチコと神ねこ様 第2774回「クリパ20／Apple Storeで2027年新春初売り、最大4／ドコモ「dポイント」「d払い」の加盟店拡大、セレッソ ほか。</description>
+      <pubDate>Sat, 26 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-27.mp3" length="3874934" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-27</guid>
+      <itunes:duration>5:23</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-26（土曜・小夜）</title>
+      <description>12月26日（土曜）のIT・テクノロジー。全12件：「マイナポータル」への不正アクセス、約30万人の個人／無料でWindowsのタスクバーのトレイにワイヤレス／一般的な光学ドライブでCDや片面一層のDVD・Blu ほか。</description>
+      <pubDate>Fri, 25 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-26.mp3" length="3434570" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-26</guid>
+      <itunes:duration>4:46</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-25（金曜・東北きりたん）</title>
+      <description>12月25日（金曜）のIT・テクノロジー。全14件：【4コマ】魔王軍はホワイト企業 2213話目「年末の／話の途中で割り込める。日本語AI「LLM-jp-Mo／動画編集や複数PC操作に対応、「Hermes Age ほか。</description>
+      <pubDate>Thu, 24 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-25.mp3" length="3588090" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-25</guid>
+      <itunes:duration>4:59</itunes:duration>
+      <itunes:author>東北きりたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-24（木曜・琴詠ニア）</title>
+      <description>12月24日（木曜）のIT・テクノロジー。全15件：自分のローカルAIエージェントにiPhoneからアク／【福田昭のセミコン業界最前線】ムーアの法則は引退か、／【AIこんな感じで使ってます】AIデータ基盤エンジニ ほか。</description>
+      <pubDate>Wed, 23 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-24.mp3" length="3734386" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-24</guid>
+      <itunes:duration>5:11</itunes:duration>
+      <itunes:author>琴詠ニア</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-23（水曜・雨晴はう）</title>
+      <description>12月23日（水曜）のIT・テクノロジー。全14件：【4コマ】サチコと神ねこ様 第2772回「クリパ20／マイナポータルに不正アクセス 自治体への電子申請など／4万円台の31.5型4Kモニター、INNOCN「D3 ほか。</description>
+      <pubDate>Tue, 22 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-23.mp3" length="3717394" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-23</guid>
+      <itunes:duration>5:10</itunes:duration>
+      <itunes:author>雨晴はう</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-22（火曜・春日部つむぎ）</title>
+      <description>12月22日（火曜）のIT・テクノロジー。全13件：【4コマ】魔王軍はホワイト企業 2210話目「年末の／【AIこんな感じで使ってます】コードは100% AI／【買い物山脈】引き戸玄関はスマート化できないと思って ほか。</description>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-22.mp3" length="3407514" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-22</guid>
+      <itunes:duration>4:44</itunes:duration>
+      <itunes:author>春日部つむぎ</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-21（月曜・四国めたん）</title>
+      <description>12月21日（月曜）のIT・テクノロジー。全14件：【ギア推し】手汗を気にせずゲームに熱中！あのNoct／【やじうまミニレビュー】HDMIもDisplayPo／難局の折りたたみスマホ、iPhone Duo参入でも ほか。</description>
+      <pubDate>Sun, 20 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-21.mp3" length="3467990" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-21</guid>
+      <itunes:duration>4:49</itunes:duration>
+      <itunes:author>四国めたん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-20（日曜・ずんだもん）</title>
+      <description>12月20日（日曜）のIT・テクノロジー。全12件：14.0型ノートPCで世界最軽量な「FMV Note／SANDISKのNAS用2.5インチSSD「NAS ／無料でやることリストを管理できる「OpenTodo」 ほか。</description>
+      <pubDate>Sat, 19 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-20.mp3" length="4008278" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-20</guid>
+      <itunes:duration>5:34</itunes:duration>
+      <itunes:author>ずんだもん</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>NEWSラジオ IT 2026-12-19（土曜・小夜）</title>
+      <description>12月19日（土曜）のIT・テクノロジー。全11件：レトロゲーム機を彷彿とさせるAYANEOのAndro／明日から雪降る寒さ(&gt;_／ノートPCの電池劣化を抑える100W充電器、Anke ほか。</description>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 GMT</pubDate>
+      <enclosure url="https://ShichimiOnline.github.io/radio-x7k2/it/episodes/2026-12-19.mp3" length="3618602" type="audio/mpeg"/>
+      <guid isPermaLink="false">it-news-radio-2026-12-19</guid>
+      <itunes:duration>5:01</itunes:duration>
+      <itunes:author>小夜</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
